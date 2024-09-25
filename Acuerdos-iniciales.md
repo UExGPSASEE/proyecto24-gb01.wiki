@@ -8,6 +8,8 @@ Se debe crear una breve lista de acuerdos iniciales que tendrán que serviros co
 
 # Medios de comunicación
 
+El equipo emplea distintos medios de comunicación para mantener una relación activa entre los integrantes del equipo y el profesorado de la asignatura. Las aplicaciones y plataformas que se usan para tener una comunicación efectiva se diferencian entre el grupo y el profesorado. 
+
 ## Entre el grupo
 - WhatsApp
 - Discord
@@ -18,6 +20,9 @@ Se debe crear una breve lista de acuerdos iniciales que tendrán que serviros co
 - Campus Virtual
 
 # Horario de reuniones
+
+El equipo se reúne con una frecuencia de dos días, aproximadamente. El horario de reuniones queda definido en el calendario de la siguiente manera: 
+
 - Lunes: 9:00 a 10:30
 - Miércoles: 9:00 a 10:30
 - Viernes: 12:30 a 14:00
