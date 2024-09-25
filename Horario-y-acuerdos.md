@@ -1,4 +1,15 @@
-Se debe crear una breve lista de acuerdos iniciales que tendrán que serviros como pautas o como un tipo de reglamento para vuestro funcionamiento interno.
+
+# Horario de reuniones
+
+El equipo se reúne con una frecuencia de dos días, aproximadamente. El horario de reuniones queda definido en el calendario de la siguiente manera: 
+
+- Lunes: 9:00 a 10:30
+- Miércoles: 9:00 a 10:30
+- Viernes: 12:30 a 14:00
+- Sábado: 16:00 a 17:30
+
+# Acuerdos
+
 - Frecuencia de reunión: cada dos días.
 - Frecuencia de respuesta a mensajes: cada doce horas.
 - En caso de desaparición, se intentará contactar con la persona ausente. Si no responde, se hablará con el profesorado.
@@ -19,11 +30,3 @@ El equipo emplea distintos medios de comunicación para mantener una relación a
 - Outlook
 - Campus Virtual
 
-# Horario de reuniones
-
-El equipo se reúne con una frecuencia de dos días, aproximadamente. El horario de reuniones queda definido en el calendario de la siguiente manera: 
-
-- Lunes: 9:00 a 10:30
-- Miércoles: 9:00 a 10:30
-- Viernes: 12:30 a 14:00
-- Sábado: 16:00 a 17:30
