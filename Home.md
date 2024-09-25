@@ -4,15 +4,9 @@
 - Curso 2024-2025
 
 ## Integrantes del equipo
-- Fernández González, Pablo
-- Guillén Torrado, Sara
-- Martín Ledesma, Sergio
-- Mocinha Sánchez, Daniel
+- Fernández González, Pablo (desarrollador junior)
+- Guillén Torrado, Sara (scrum master)
+- Martín Ledesma, Sergio (desarrollador senior)
+- Mocinha Sánchez, Daniel (product owner)
 
-## Metodología de trabajo: SCRUM
 
-### Roles
-- Product Owner: Daniel
-- Scrum Master: Sara
-- Desarrollador senior: Sergio
-- Desarrollador junior: Pablo
