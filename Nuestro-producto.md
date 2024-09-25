@@ -1,3 +1,6 @@
 # Mediflix
 
+
+
+
 ## Metodología aplicada
