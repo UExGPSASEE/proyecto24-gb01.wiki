@@ -9,3 +9,10 @@
 - Martín Ledesma, Sergio
 - Mocinha Sánchez, Daniel
 
+## Metodología de trabajo: SCRUM
+
+### Roles
+- Product Owner: Daniel
+- Scrum Master: Sara
+- Desarrollador senior: Sergio
+- Desarrollador junior: Pablo
