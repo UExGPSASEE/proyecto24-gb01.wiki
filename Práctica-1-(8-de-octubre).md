@@ -39,10 +39,7 @@ Además, que no se llene al completo la capacidad del equipo permite que haya m�
 
 ## Métricas de éxito
 El equipo de desarrollo considera como métrica de éxito:
-* El correcto funcionamiento de la historia de usuario a implementar. Esto incluye:
-* * Eficacia de la implementación.
-* * Testeo de la implementación.
-* * Corrección de errores.
+* El correcto funcionamiento de la historia de usuario a implementar. Esto incluye: eficacia de la implementación, testeo de la implementación y corrección de errores.
 * Completar todas las tareas asignadas a una épica.
  
 Hay que tener en cuenta que no todas las épicas se completan en un mismo sprint, ya que a veces la complejidad de algunas tareas obliga a retrasar su implementación y, por tanto, a retrasar la finalización de la épica.
@@ -52,7 +49,7 @@ Hay que tener en cuenta que no todas las épicas se completan en un mismo sprint
 El gran debate: escoger el nombre y logo comercial que se le atribuiría al producto a desarrollar en la asignatura. Entre los nombres seleccionados se destacan Medflix y Mediflix. 
 
 Tras varios Daily SCRUM, se acordó un compromiso entre ambos bandos que el nombre por el que se conocería al producto sería Mediflí, manteniendo la inspiración en el contenido multimedia que se distribuye y en la plataforma Netflix, pero otorgándole un toque más castellano. Una vez seleccionado el nombre, el logo se pudo diseñar acorde a lo seleccionado.
-## Modelo de proceso de desarrollo: SCRUM o UP
+### Modelo de proceso de desarrollo: SCRUM o UP
 Las dos posibles opciones para el proceso de desarrollo de Mediflí eran SCRUM y UP.
 
 Después de una reunión, se realizó un acuerdo entre los miembros del equipo para utilizar SCRUM como modelo de proceso debido a la adaptabilidad que proporciona y el margen que proporciona en caso de sufrir algún retraso en las posteriores entregas.
