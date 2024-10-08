@@ -10,7 +10,10 @@ El equipo se reúne con una frecuencia de dos días, aproximadamente. El horario
 
 # Acuerdos
 
-- Frecuencia de reunión: cada dos días.
+- Tipos de reunión:
+  - Encuentro presencial (a diario)
+  - Laboratorios (dos veces por semana)
+  - Reunión virtual (cada dos días)
 - Frecuencia de respuesta a mensajes: cada doce horas.
 - En caso de desaparición, se intentará contactar con la persona ausente. Si no responde, se hablará con el profesorado.
 - En caso de que alguien deba ausentarse durante más de tres días, deberá avisar presencialmente y dejar la ausencia por escrito en el canal «comunicados» de Discord.
@@ -29,4 +32,5 @@ El equipo emplea distintos medios de comunicación para mantener una relación a
 ## Con los profesores
 - Outlook
 - Campus Virtual
+- Slack
 
