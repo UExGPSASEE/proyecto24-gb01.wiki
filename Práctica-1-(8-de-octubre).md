@@ -5,7 +5,7 @@ En esta entrega se explica la herramienta utilizada (ProjectLibre) y las decisio
 
 ProjectLibre es una herramienta software de administración de proyectos de código abierto con una interfaz intuitiva que ofrece funcionalidades completas respecto a la gestión de proyectos software.
 
-* El equipo de desarrollo escogió utilizar esta herramienta frente a otras opciones como Open Project o Microsoft Project debido a los siguientes motivos:
+El equipo de desarrollo escogió utilizar esta herramienta frente a otras opciones como Open Project o Microsoft Project debido a los siguientes motivos:
 * ProjectLibre es de código abierto y gratuito, por lo que cualquier miembro del equipo puede acceder a la herramienta y hacer uso de ella sin pagar costes adicionales.
 * ProjectLibre es compatible con Microsoft Project, permitiendo exportar las planificaciones que el equipo de desarrollo haya realizado y que el profesorado pueda usar tanto la herramienta de acceso gratuito o de pago para realizar las correcciones.
 * ProjectLibre cuenta con una interfaz simple que permite planificar el proyecto de forma rápida, una vez que has aprendido a controlar la herramienta.
