@@ -8,3 +8,8 @@ Concretamente, el proceso de desarrollo de Mediflí se basa en SCRUM, un enfoque
 
 Se ha optado por SCRUM en vez de UP para que el equipo aprenda a trabajar en un entorno ágil y pueda aplicar los conocimientos adquiridos en futuros proyectos. Además, sirve para fomentar los valores en los que se basa SCRUM (honestidad, apertura, respeto, confianza, etc.).
 
+SCRUM se basa en tres roles principales:
+* Product Owner (propietario del producto). Experto en el producto y responsable de crear y gestionar los requisitos (product backlog).
+* Scrum Master (experto en SCRUM). Responsable de guiar al equipo y de asegurarse de que se siguen los principios y valores de SCRUM.
+* Equipo de desarrollo: programador senior y programador junior. Su trabajo principal será implementar la arquitectura y los requisitos de Mediflí.
+Para aumentar la colaboración y el sentimiento de equipo, todos los miembros serán partícipes de todas las reuniones y decisiones del proyecto, así como del desarrollo, de la revisión y la retrospectiva de cada sprint.
