@@ -1,4 +1,4 @@
-# Resolución de conflictos
+# Conflictos
 
 ## Nombre y logotipo del producto
 Tras varios Daily SCRUM, se acordó un compromiso entre ambos bandos que el nombre por el que se conocería al producto sería Mediflí, manteniendo la inspiración en el contenido multimedia que se distribuye y en la plataforma Netflix, pero otorgándole un toque más español.
