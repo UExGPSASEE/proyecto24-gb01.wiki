@@ -1,0 +1,23 @@
+En esta entrega se explica la herramienta utilizada (ProjectLibre) y las decisiones tomadas durante la planificación.
+
+## ProjectLibre
+### Elección de la herramienta
+
+ProjectLibre es una herramienta software de administración de proyectos de código abierto con una interfaz intuitiva que ofrece funcionalidades completas respecto a la gestión de proyectos software.
+
+* El equipo de desarrollo escogió utilizar esta herramienta frente a otras opciones como Open Project o Microsoft Project debido a los siguientes motivos:
+* ProjectLibre es de código abierto y gratuito, por lo que cualquier miembro del equipo puede acceder a la herramienta y hacer uso de ella sin pagar costes adicionales.
+* ProjectLibre es compatible con Microsoft Project, permitiendo exportar las planificaciones que el equipo de desarrollo haya realizado y que el profesorado pueda usar tanto la herramienta de acceso gratuito o de pago para realizar las correcciones.
+* ProjectLibre cuenta con una interfaz simple que permite planificar el proyecto de forma rápida, una vez que has aprendido a controlar la herramienta.
+
+### Problemas durante la planificación
+ 
+El equipo de desarrollo ha tenido varios problemas a la hora de interpretar los elementos que conforman una planificación y el aprendizaje sobre la herramienta, entre los cuales están:
+
+* Curva de aprendizaje inicial: ProjectLibre es una herramienta que cuenta con una interfaz simple y, en ocasiones, puede resultar intuitiva. Se resalta «en ocasiones». Sin embargo, para aquellas personas que no estén familiarizadas con la herramienta, puede resultar dificultoso conocer todas las funciones que ofrece junto a los detalles que deben cuidarse. Este hecho ha provocado el atraso en el desarrollo de la planificación del proyecto.
+
+* Ciertos atajos de teclado no disponibles: ProjectLibre carece de ciertos atajos de teclado que dificultan el desarrollo ágil de la planificación, como la posibilidad de copiar y pegar varios elementos específicos a la vez (a veces no se copian o se seleccionan elementos de más).
+
+* Restructuración de la planificación: El equipo de desarrollo tuvo problemas a la hora de llevar a cabo una planificación según el modelo de proceso de desarrollo SCRUM. Esto se debe a la excesiva granularidad con las que contaban las tareas que se habían planteado en la planificación y la organización más parecida a UP (Proceso Unificado) que a SCRUM debido al desarrollo en cascada.
+
+* Desarrollo de épicas e historias de usuarios: El equipo de desarrollo tuvo dificultades a la hora de interpretar las diferencias entre épicas, historia de usuarios y requisitos. Esto es debido a la captura de requisitos y su granularidad: las tareas asociadas a cada épica no se correspondían con historias de usuario. Por suerte, se logró solucionar durante la sesión de  laboratorio, durante la cual se tuvo que reescribir la mayor parte de historias de usuarios y agruparlas por otras épicas que las pudiesen relacionar mejor.
