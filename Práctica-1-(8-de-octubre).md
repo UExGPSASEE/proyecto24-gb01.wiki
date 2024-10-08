@@ -43,30 +43,3 @@ El equipo de desarrollo considera como métrica de éxito:
 * Completar todas las tareas asignadas a una épica.
  
 Hay que tener en cuenta que no todas las épicas se completan en un mismo sprint, ya que a veces la complejidad de algunas tareas obliga a retrasar su implementación y, por tanto, a retrasar la finalización de la épica.
-
-## Resolución de conflictos
-### Nombre y logotipo del producto
-El gran debate: escoger el nombre y logo comercial que se le atribuiría al producto a desarrollar en la asignatura. Entre los nombres seleccionados se destacan Medflix y Mediflix. 
-
-Tras varios Daily SCRUM, se acordó un compromiso entre ambos bandos que el nombre por el que se conocería al producto sería Mediflí, manteniendo la inspiración en el contenido multimedia que se distribuye y en la plataforma Netflix, pero otorgándole un toque más castellano. Una vez seleccionado el nombre, el logo se pudo diseñar acorde a lo seleccionado.
-### Modelo de proceso de desarrollo: SCRUM o UP
-Las dos posibles opciones para el proceso de desarrollo de Mediflí eran SCRUM y UP.
-
-Después de una reunión, se realizó un acuerdo entre los miembros del equipo para utilizar SCRUM como modelo de proceso debido a la adaptabilidad que proporciona y el margen que proporciona en caso de sufrir algún retraso en las posteriores entregas.
-### Perfiles de cuenta
-El debate acerca del número de perfiles que un usuario podría tener activos según el tipo de suscripción que este pagase.
-Entre las posibles soluciones, se contemplaba que el usuario tuviese un número fijo de perfiles o variar el número dependiendo de la suscripción del usuario.
-
-El problema se discutió y se llegó a la conclusión de que el usuario, independientemente del tipo de suscripción que tuviese, dispondría de cuatro perfiles de usuario para crear; reduciendo así la complejidad de implementación y dando un trato equitativo a cualquier usuario que quiera acceder a la plataforma.
-### Tipos de suscripción
-¿Cuántas suscripciones se deberían añadir a la aplicación? ¿Debería haber siquiera suscripción?
-
-La opción más favorable fue permitir una opción gratuita y proporcionar una suscripción de pago. 
-
-También se barajó aplicar otros métodos empleados en el mercado, como añadir varios niveles de membresía o restringirlo según la cantidad de anuncios que se pudiesen añadir, o incluso que hubiera contenido en alquiler. Sin embargo, tras realizar una reunión, se acordó buscar el beneficio de los usuarios frente a maximizar los ingresos que pudiese generar el producto. Por tanto, se optó por tener una suscripción gratuita y una suscripción de pago.
-
-En caso de querer aumentar el número de tipos de suscripciones, se decidió reflejar la suscripción en el modelo de datos, en vez de quedarlo como un atributo simple del usuario.
-### Conflictos de los requisitos
-Durante la fase inicial se solucionaron una serie de conflictos, según su prioridad, mediante un debate grupal. 
-
-También se eliminaron varios requisitos debido a que eran redundantes con otros.
