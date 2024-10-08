@@ -13,3 +13,14 @@ SCRUM se basa en tres roles principales:
 * Scrum Master (experto en SCRUM). Responsable de guiar al equipo y de asegurarse de que se siguen los principios y valores de SCRUM.
 * Equipo de desarrollo: programador senior y programador junior. Su trabajo principal será implementar la arquitectura y los requisitos de Mediflí.
 Para aumentar la colaboración y el sentimiento de equipo, todos los miembros serán partícipes de todas las reuniones y decisiones del proyecto, así como del desarrollo, de la revisión y la retrospectiva de cada sprint.
+
+Los sprints tendrán una duración de una semana.
+
+Para una comunicación ágil y seguimiento continuo, distinguimos tres tipos de reuniones:
+Encuentros presenciales. Encuentros muy cortos, de lunes a jueves, al salir de clase, para compartir los avances de cada miembro. Duración de menos de quince minutos.
+Clases de laboratorio. Durante el horario de laboratorio de las asignaturas de ASEE (miércoles a las 15:30) y GPS (lunes a las 17:30), de una duración de dos horas.
+Reuniones virtuales. Reuniones a través de Discord, para revisar y planificar el trabajo. Duración de hora y media como máximo.
+
+Para que una reunión sea considerada efectiva, al menos tres de los cuatro miembros deben estar presentes. Si no se cumple esta condición, se concertará otra reunión.
+
+GitHub como herramienta de control de versiones y de documentación a través del repositorio y de su Wiki.
