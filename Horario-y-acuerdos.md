@@ -9,16 +9,21 @@ El equipo se reúne con una frecuencia de dos días, aproximadamente. El horario
 - Sábado: 16:00 a 17:30
 
 # Acuerdos
-
-- Tipos de reunión:
-  - Encuentro presencial (a diario)
-  - Laboratorios (dos veces por semana)
-  - Reunión virtual (cada dos días)
 - Frecuencia de respuesta a mensajes: cada doce horas.
 - En caso de desaparición, se intentará contactar con la persona ausente. Si no responde, se hablará con el profesorado.
 - En caso de que alguien deba ausentarse durante más de tres días, deberá avisar presencialmente y dejar la ausencia por escrito en el canal «comunicados» de Discord.
-
 - Entorno para intercambiar información: esta Wiki y los medios de comunicación.
+
+Se utilizará GitHub como herramienta de control de versiones y de documentación a través del repositorio y de su Wiki.  
+
+No obstante, durante el desarrollo del proyecto se utilizará un repositorio privado para controlar el acceso no autorizado a los recursos del proyecto. La Wiki pública se actualizará cuando haya que realizar alguna entrega.  
+
+## Tipos de reunión
+- Encuentro presencial (a diario)
+- Laboratorios (dos veces por semana)
+- Reunión virtual (cada dos días)
+
+Para que una reunión sea considerada efectiva, al menos tres de los cuatro miembros deben estar presentes. Si no se cumple esta condición, se concertará otra reunión.
 
 # Medios de comunicación
 
