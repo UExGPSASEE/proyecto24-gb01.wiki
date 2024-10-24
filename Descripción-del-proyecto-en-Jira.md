@@ -1,4 +1,7 @@
-## Traducción del proyecto desde ProjectLibreel calendario de ProjectLibre
+## Traducción del proyecto desde ProjectLibre
+Modificar el calendario de ProjectLibre
+
+## Correcciones
 Añadir los requisitos EP a Jira
 Añadir los HU a cada EP
 Añadir descripciones y tiempos a EP y HU
