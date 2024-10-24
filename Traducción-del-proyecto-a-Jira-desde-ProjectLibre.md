@@ -4,7 +4,9 @@ Durante la segunda entrega de la asignatura, se solicitó trasladar la informaci
 
 Antes de realizar el traspaso de información entre aplicaciones, fue necesario realizar modificaciones en la planificación, debidas principalmente a problemas encontrados durante la entrega anterior y notificados por el profesorado.
 
-Uno de los problemas identificados fue el sobreesfuerzo llevado a cabo semanalmente. Fue necesaria la reorganización de las fechas de realización de numerosas tareas con el fin de evitar exceder las horas disponibles por los integrantes del grupo.
+Uno de los problemas identificados fue el sobreesfuerzo llevado a cabo semanalmente, llegando a superar hasta el 200 % en algunos casos. Fue necesaria la reorganización de las fechas de realización de numerosas tareas con el fin de evitar exceder las horas disponibles por los integrantes del grupo.
+
+![image](https://github.com/user-attachments/assets/b0a8c70f-4153-4555-b043-1969fa18f78d)
 
 # Traducción a Jira
 
@@ -16,3 +18,9 @@ Se añadió la siguiente información por tarea:
 * **Fecha de inicio y fin estimadas**, que debieron ser modificadas al revisar la entrega anterior.
 * **Responsable/s de la tarea**: con la excepción de las subtareas, que solo pueden realizarse por una única persona, en aquellos requisitos en los que trabaje más de un integrante, se asignó en el campo "equipo" un grupo de trabajo formado por quienes trabajarán en la tarea. Por defecto, este parámetro incluye el grupo de trabajo general formado por todos los integrantes.
 * **Relaciones de dependencia entre tareas**, con el fin de determinar el orden en el que se realizan.
+
+Con esta información, fue posible generar un cronograma que mostrara la planificación de las tareas de manera gráfica:
+
+![image](https://github.com/user-attachments/assets/dc5432a3-5fa7-4f1a-aa2f-c3c59b4f6505)
+
+
