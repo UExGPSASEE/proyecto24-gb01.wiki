@@ -1,5 +1,7 @@
 Durante la segunda entrega de la asignatura, se solicitó trasladar la información introducida en ProjectLibre sobre la planificación del proyecto a un nuevo entorno de trabajo gestionado por la herramienta Jira. 
 
+**Jira** es una plataforma ampliamente utilizada para la gestión de proyectos, especialmente en entornos de desarrollo ágil tales como Scrum, utilizado en este proyecto. Optimiza la planificación y la visibilidad de la gestión del proyecto, por lo que resulta más sencilla e intuitiva de utilizar en contraste con ProjectLibre.
+
 # Revisión de la planificación en ProyectLibre
 
 Antes de realizar el traspaso de información entre aplicaciones, fue necesario realizar modificaciones en la planificación, debidas principalmente a problemas encontrados durante la entrega anterior y notificados por el profesorado.
