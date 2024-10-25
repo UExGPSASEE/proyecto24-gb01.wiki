@@ -204,3 +204,12 @@ Se revisan los fallos. El docente comprueba la planificación rehecha y comenta 
 
 ### Laboratorio presencial (ASEE): 15:30
 Se hacen las primeras pruebas de conexión entre API y BD.
+
+## Viernes 25 de octubre de 2024. Reunión virtual
+Sergio no puede asistir. Sara llega tarde.
+
+
+Se actualiza la Wiki de GitHub. Se añaden las actas de reuniones y más documentación a la Wiki.
+
+
+Se realiza la segunda entrega de GPS.
