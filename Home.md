@@ -18,7 +18,7 @@ Las páginas de esta Wiki son solo extractos de la documentación oficial.
 ## Enlaces externos
 Jira: https://gb01.atlassian.net/jira/software/projects/GG/boards/2/timeline  
 
-Google Sheets: https://docs.google.com/spreadsheets/d/102WMc0Ctta4Xp9W7snp6RdB3VDocK-AYQ0q5qF9xG_s/edit?usp=sharing  
+Calendario (Google Sheets): https://docs.google.com/spreadsheets/d/102WMc0Ctta4Xp9W7snp6RdB3VDocK-AYQ0q5qF9xG_s/edit?usp=sharing  
 
 ## Repositorios privados
 
